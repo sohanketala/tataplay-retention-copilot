@@ -244,7 +244,7 @@ Cluster IDs (`0`, `1`, `2`, `3`) are nominal labels and do not imply ordering or
 
 | Model | Best `alpha` | CV `R2` | Test `R2` | Test MAE | Test RMSE |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `LinearRegression` | `None` | `nan` | 0.9930 | 20.16 | 24.70 |
+| `LinearRegression` | `None` | `N/A` | 0.9930 | 20.16 | 24.70 |
 | `Ridge` | `0.01` | 0.9941 | 0.9930 | 20.16 | 24.70 |
 | `Lasso` | `0.1` | 0.9941 | 0.9930 | 20.11 | 24.65 |
 
