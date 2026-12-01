@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **Tata Play Subscriber Retention & Support Copilot** is an end-to-end data engineering, machine learning, and language-model pipeline built to curb monthly subscriber churn and assist retention and customer support teams. It cleans raw subscriber and recharge exports into a SQLite database (Part A), trains a leak-free churn classifier tuned to asymmetric retention costs (Part B), segments subscribers and ranks top revenue at risk using regularized spend models (Part C), and implements ticket classification, Pydantic-validated extraction, grounded policy retrieval, and retention brief generation (Part D).
+This project cleans subscriber and recharge data into SQLite (Part A), models churn (Part B), segments users and ranks revenue at risk (Part C), and runs ticket classification, extraction, RAG, and retention briefs (Part D). It cleans raw subscriber and recharge exports into a SQLite database (Part A), trains a leak-free churn classifier tuned to asymmetric retention costs (Part B), segments subscribers and ranks top revenue at risk using regularized spend models (Part C), and implements ticket classification, Pydantic-validated extraction, grounded policy retrieval, and retention brief generation (Part D).
 
 All raw datasets and policy documents are generated deterministically by `generate_data.py`, and all language-model calls run offline via `mock_llm.py`. All metrics, tables, and notes are written directly in text with no external links or image assets.
 
@@ -175,7 +175,7 @@ python copilot.py
 | 9 | 0.944 | 0.468 |
 | 10 | 0.957 | 0.440 |
 
-As tree depth increases, training accuracy approaches 1.000 while validation F1 peaks around depth 6 and drops at higher depths because deep trees overfit training noise rather than generalizing to unseen subscribers.
+Deeper trees overfit training data (train accuracy reaches 1.000), while validation F1 peaks at depth 6 (0.545)..
 
 ### Cross-Validation, Cost Thresholding, and Test Evaluation
 
